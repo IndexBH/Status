@@ -53,7 +53,7 @@
     "uptimeYear": "100.00%",
     "time": 446,
     "timeDay": 342,
-    "timeWeek": 385,
+    "timeWeek": 382,
     "timeMonth": 409,
     "timeYear": 446,
     "dailyMinutesDown": {}
@@ -65,14 +65,14 @@
     "slug": "index-ba-status-hetrix",
     "status": "down",
     "uptime": "98.61%",
-    "uptimeDay": "94.50%",
-    "uptimeWeek": "95.77%",
-    "uptimeMonth": "95.59%",
+    "uptimeDay": "93.33%",
+    "uptimeWeek": "95.61%",
+    "uptimeMonth": "95.55%",
     "uptimeYear": "98.61%",
     "time": 578,
     "timeDay": 532,
     "timeWeek": 475,
-    "timeMonth": 522,
+    "timeMonth": 521,
     "timeYear": 578,
     "dailyMinutesDown": {
       "2026-10-25": 23,
@@ -111,7 +111,7 @@
       "2026-11-29": 57,
       "2026-12-01": 65,
       "2026-12-02": 137,
-      "2026-12-03": 80
+      "2026-12-03": 96
     }
   },
   {
@@ -148,8 +148,8 @@
     "uptimeYear": "99.76%",
     "time": 2960,
     "timeDay": 15144,
-    "timeWeek": 11338,
-    "timeMonth": 9147,
+    "timeWeek": 11326,
+    "timeMonth": 9149,
     "timeYear": 2960,
     "dailyMinutesDown": {
       "2026-09-01": 14,
