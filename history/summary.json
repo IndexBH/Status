@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 582,
-    "timeDay": 390,
+    "timeDay": 384,
     "timeWeek": 497,
-    "timeMonth": 452,
+    "timeMonth": 451,
     "timeYear": 582,
     "dailyMinutesDown": {
       "2026-09-30": 41
@@ -32,8 +32,8 @@
     "uptimeYear": "99.98%",
     "time": 2008,
     "timeDay": 1684,
-    "timeWeek": 1703,
-    "timeMonth": 1714,
+    "timeWeek": 1702,
+    "timeMonth": 1715,
     "timeYear": 2008,
     "dailyMinutesDown": {
       "2026-09-16": 16,
@@ -52,8 +52,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 444,
-    "timeDay": 361,
-    "timeWeek": 389,
+    "timeDay": 350,
+    "timeWeek": 390,
     "timeMonth": 370,
     "timeYear": 444,
     "dailyMinutesDown": {}
@@ -64,14 +64,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/hetrix.status.index.ba.ico",
     "slug": "index-ba-status-hetrix",
     "status": "up",
-    "uptime": "98.49%",
-    "uptimeDay": "85.31%",
-    "uptimeWeek": "91.68%",
-    "uptimeMonth": "95.01%",
-    "uptimeYear": "98.49%",
+    "uptime": "98.46%",
+    "uptimeDay": "81.11%",
+    "uptimeWeek": "91.08%",
+    "uptimeMonth": "94.87%",
+    "uptimeYear": "98.46%",
     "time": 574,
-    "timeDay": 521,
-    "timeWeek": 463,
+    "timeDay": 518,
+    "timeWeek": 464,
     "timeMonth": 473,
     "timeYear": 574,
     "dailyMinutesDown": {
@@ -114,7 +114,7 @@
       "2026-12-08": 39,
       "2026-12-10": 102,
       "2026-12-11": 32,
-      "2026-12-12": 211
+      "2026-12-12": 272
     }
   },
   {
@@ -129,8 +129,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 730,
-    "timeDay": 740,
-    "timeWeek": 711,
+    "timeDay": 708,
+    "timeWeek": 710,
     "timeMonth": 708,
     "timeYear": 730,
     "dailyMinutesDown": {
@@ -149,11 +149,11 @@
     "uptimeWeek": "98.70%",
     "uptimeMonth": "98.98%",
     "uptimeYear": "99.70%",
-    "time": 3136,
-    "timeDay": 3918,
-    "timeWeek": 7407,
-    "timeMonth": 10233,
-    "timeYear": 3136,
+    "time": 3135,
+    "timeDay": 3843,
+    "timeWeek": 7378,
+    "timeMonth": 10228,
+    "timeYear": 3135,
     "dailyMinutesDown": {
       "2026-09-01": 14,
       "2026-09-16": 28,
