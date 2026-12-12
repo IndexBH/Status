@@ -11,8 +11,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 582,
-    "timeDay": 388,
-    "timeWeek": 480,
+    "timeDay": 387,
+    "timeWeek": 481,
     "timeMonth": 448,
     "timeYear": 582,
     "dailyMinutesDown": {
@@ -31,9 +31,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 2008,
-    "timeDay": 1673,
-    "timeWeek": 1698,
-    "timeMonth": 1715,
+    "timeDay": 1674,
+    "timeWeek": 1689,
+    "timeMonth": 1714,
     "timeYear": 2008,
     "dailyMinutesDown": {
       "2026-09-16": 16,
@@ -52,8 +52,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 444,
-    "timeDay": 353,
-    "timeWeek": 382,
+    "timeDay": 352,
+    "timeWeek": 383,
     "timeMonth": 370,
     "timeYear": 444,
     "dailyMinutesDown": {}
@@ -65,9 +65,9 @@
     "slug": "index-ba-status-hetrix",
     "status": "up",
     "uptime": "98.29%",
-    "uptimeDay": "55.97%",
-    "uptimeWeek": "88.32%",
-    "uptimeMonth": "94.12%",
+    "uptimeDay": "54.91%",
+    "uptimeWeek": "88.17%",
+    "uptimeMonth": "94.08%",
     "uptimeYear": "98.29%",
     "time": 574,
     "timeDay": 513,
@@ -114,7 +114,7 @@
       "2026-12-08": 39,
       "2026-12-10": 102,
       "2026-12-11": 32,
-      "2026-12-12": 634
+      "2026-12-12": 649
     }
   },
   {
@@ -150,9 +150,9 @@
     "uptimeMonth": "98.98%",
     "uptimeYear": "99.70%",
     "time": 3137,
-    "timeDay": 3996,
-    "timeWeek": 7042,
-    "timeMonth": 10206,
+    "timeDay": 3974,
+    "timeWeek": 7036,
+    "timeMonth": 10205,
     "timeYear": 3137,
     "dailyMinutesDown": {
       "2026-09-01": 14,
@@ -186,7 +186,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 323,
-    "timeDay": 99,
+    "timeDay": 98,
     "timeWeek": 125,
     "timeMonth": 127,
     "timeYear": 323,
