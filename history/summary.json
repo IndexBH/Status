@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 577,
-    "timeDay": 311,
+    "timeDay": 307,
     "timeWeek": 385,
-    "timeMonth": 427,
+    "timeMonth": 426,
     "timeYear": 577,
     "dailyMinutesDown": {
       "2026-09-30": 41
@@ -31,9 +31,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 1999,
-    "timeDay": 1685,
-    "timeWeek": 1670,
-    "timeMonth": 1720,
+    "timeDay": 1711,
+    "timeWeek": 1674,
+    "timeMonth": 1721,
     "timeYear": 1999,
     "dailyMinutesDown": {
       "2026-09-16": 16,
@@ -52,8 +52,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 441,
-    "timeDay": 295,
-    "timeWeek": 340,
+    "timeDay": 277,
+    "timeWeek": 341,
     "timeMonth": 369,
     "timeYear": 441,
     "dailyMinutesDown": {}
@@ -64,13 +64,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/hetrix.status.index.ba.ico",
     "slug": "index-ba-status-hetrix",
     "status": "up",
-    "uptime": "96.84%",
+    "uptime": "96.81%",
     "uptimeDay": "76.31%",
     "uptimeWeek": "59.83%",
-    "uptimeMonth": "86.56%",
-    "uptimeYear": "96.84%",
+    "uptimeMonth": "86.42%",
+    "uptimeYear": "96.81%",
     "time": 571,
-    "timeDay": 467,
+    "timeDay": 461,
     "timeWeek": 466,
     "timeMonth": 474,
     "timeYear": 571,
@@ -118,7 +118,7 @@
       "2026-12-15": 814,
       "2026-12-16": 91,
       "2026-12-18": 277,
-      "2026-12-19": 152
+      "2026-12-19": 212
     }
   },
   {
@@ -133,8 +133,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 730,
-    "timeDay": 717,
-    "timeWeek": 715,
+    "timeDay": 718,
+    "timeWeek": 716,
     "timeMonth": 712,
     "timeYear": 730,
     "dailyMinutesDown": {
@@ -154,9 +154,9 @@
     "uptimeMonth": "99.16%",
     "uptimeYear": "99.72%",
     "time": 3114,
-    "timeDay": 2195,
-    "timeWeek": 2362,
-    "timeMonth": 8502,
+    "timeDay": 2256,
+    "timeWeek": 2370,
+    "timeMonth": 8479,
     "timeYear": 3114,
     "dailyMinutesDown": {
       "2026-09-01": 14,
