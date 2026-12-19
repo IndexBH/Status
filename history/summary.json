@@ -11,7 +11,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 577,
-    "timeDay": 307,
+    "timeDay": 311,
     "timeWeek": 385,
     "timeMonth": 427,
     "timeYear": 577,
@@ -31,9 +31,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 1999,
-    "timeDay": 1672,
+    "timeDay": 1685,
     "timeWeek": 1670,
-    "timeMonth": 1719,
+    "timeMonth": 1720,
     "timeYear": 1999,
     "dailyMinutesDown": {
       "2026-09-16": 16,
@@ -52,8 +52,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 441,
-    "timeDay": 288,
-    "timeWeek": 339,
+    "timeDay": 295,
+    "timeWeek": 340,
     "timeMonth": 369,
     "timeYear": 441,
     "dailyMinutesDown": {}
@@ -64,14 +64,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/hetrix.status.index.ba.ico",
     "slug": "index-ba-status-hetrix",
     "status": "up",
-    "uptime": "96.86%",
+    "uptime": "96.84%",
     "uptimeDay": "76.31%",
     "uptimeWeek": "59.83%",
-    "uptimeMonth": "86.70%",
-    "uptimeYear": "96.86%",
+    "uptimeMonth": "86.56%",
+    "uptimeYear": "96.84%",
     "time": 571,
     "timeDay": 467,
-    "timeWeek": 467,
+    "timeWeek": 466,
     "timeMonth": 474,
     "timeYear": 571,
     "dailyMinutesDown": {
@@ -118,7 +118,7 @@
       "2026-12-15": 814,
       "2026-12-16": 91,
       "2026-12-18": 277,
-      "2026-12-19": 92
+      "2026-12-19": 152
     }
   },
   {
@@ -133,8 +133,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 730,
-    "timeDay": 720,
-    "timeWeek": 716,
+    "timeDay": 717,
+    "timeWeek": 715,
     "timeMonth": 712,
     "timeYear": 730,
     "dailyMinutesDown": {
@@ -154,9 +154,9 @@
     "uptimeMonth": "99.16%",
     "uptimeYear": "99.72%",
     "time": 3114,
-    "timeDay": 2154,
-    "timeWeek": 2364,
-    "timeMonth": 8562,
+    "timeDay": 2195,
+    "timeWeek": 2362,
+    "timeMonth": 8502,
     "timeYear": 3114,
     "dailyMinutesDown": {
       "2026-09-01": 14,
@@ -191,7 +191,7 @@
     "uptimeYear": "99.96%",
     "time": 317,
     "timeDay": 78,
-    "timeWeek": 96,
+    "timeWeek": 97,
     "timeMonth": 116,
     "timeYear": 317,
     "dailyMinutesDown": {
