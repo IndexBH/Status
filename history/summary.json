@@ -11,8 +11,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 574,
-    "timeDay": 443,
-    "timeWeek": 377,
+    "timeDay": 445,
+    "timeWeek": 375,
     "timeMonth": 411,
     "timeYear": 574,
     "dailyMinutesDown": {
@@ -31,8 +31,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 1996,
-    "timeDay": 1760,
-    "timeWeek": 1685,
+    "timeDay": 1762,
+    "timeWeek": 1686,
     "timeMonth": 1723,
     "timeYear": 1996,
     "dailyMinutesDown": {
@@ -52,7 +52,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 439,
-    "timeDay": 291,
+    "timeDay": 293,
     "timeWeek": 313,
     "timeMonth": 358,
     "timeYear": 439,
@@ -64,11 +64,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/hetrix.status.index.ba.ico",
     "slug": "index-ba-status-hetrix",
     "status": "down",
-    "uptime": "96.45%",
-    "uptimeDay": "76.60%",
+    "uptime": "96.44%",
+    "uptimeDay": "75.48%",
     "uptimeWeek": "76.67%",
-    "uptimeMonth": "84.36%",
-    "uptimeYear": "96.45%",
+    "uptimeMonth": "84.32%",
+    "uptimeYear": "96.44%",
     "time": 569,
     "timeDay": 528,
     "timeWeek": 464,
@@ -120,7 +120,7 @@
       "2026-12-19": 870,
       "2026-12-20": 32,
       "2026-12-21": 268,
-      "2026-12-22": 69
+      "2026-12-22": 85
     }
   },
   {
@@ -158,7 +158,7 @@
     "time": 3102,
     "timeDay": 2072,
     "timeWeek": 2071,
-    "timeMonth": 7741,
+    "timeMonth": 7742,
     "timeYear": 3102,
     "dailyMinutesDown": {
       "2026-09-01": 14,
